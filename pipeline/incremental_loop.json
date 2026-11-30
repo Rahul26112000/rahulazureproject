@@ -80,7 +80,7 @@
 									"parameters": {
 										"container": "bronze",
 										"folder": {
-											"value": "@item().tables",
+											"value": "@item().table",
 											"type": "Expression"
 										},
 										"file": {
