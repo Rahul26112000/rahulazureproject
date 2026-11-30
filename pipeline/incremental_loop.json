@@ -180,10 +180,13 @@
 												"parameters": {
 													"container": "bronze",
 													"folder": {
-														"value": "@pipeline().parameters.tables",
+														"value": "@item().tables",
 														"type": "Expression"
 													},
-													"file": "@concat(pipeline().parameters.tables,'_',variables('current'))"
+													"file": {
+														"value": "@concat(item().table,'_',variables('current'))",
+														"type": "Expression"
+													}
 												}
 											},
 											"enableLogging": false,
